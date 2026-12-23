@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
-Sitemap: https://username-generator-tool.vercel.app/sitemap.xml
+Sitemap: https://username-generator-tool-eight.vercel.app/sitemap.xml
 
 
 
